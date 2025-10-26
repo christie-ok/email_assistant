@@ -7,6 +7,12 @@ import Config
 # any compile-time configuration in here, as it won't be applied.
 # The block below contains prod specific runtime configuration.
 
+# Gmail API Configuration
+config :email_assistant, EmailAssistant.Gmail.Client,
+  client_id: System.get_env("GMAIL_CLIENT_ID"),
+  client_secret: System.get_env("GMAIL_CLIENT_SECRET"),
+  refresh_token: System.get_env("GMAIL_REFRESH_TOKEN")
+
 # ## Using releases
 #
 # If you use `mix release`, you need to explicitly enable the server

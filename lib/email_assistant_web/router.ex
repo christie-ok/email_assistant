@@ -18,6 +18,11 @@ defmodule EmailAssistantWeb.Router do
     pipe_through :browser
 
     get "/", PageController, :home
+
+    # Gmail OAuth routes
+    get "/auth/gmail", GmailAuthController, :authorize
+    get "/auth/gmail/callback", GmailAuthController, :callback
+    get "/gmail/tokens", GmailAuthController, :tokens
   end
 
   # Other scopes may use custom stacks.

@@ -2,7 +2,9 @@ defmodule EmailAssistantWeb.ErrorJSONTest do
   use EmailAssistantWeb.ConnCase, async: true
 
   test "renders 404" do
-    assert EmailAssistantWeb.ErrorJSON.render("404.json", %{}) == %{errors: %{detail: "Not Found"}}
+    assert EmailAssistantWeb.ErrorJSON.render("404.json", %{}) == %{
+             errors: %{detail: "Not Found"}
+           }
   end
 
   test "renders 500" do

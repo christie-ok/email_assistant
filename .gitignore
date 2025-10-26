@@ -35,3 +35,6 @@ email_assistant-*.tar
 npm-debug.log
 /assets/node_modules/
 
+.env
+.envrc
+
